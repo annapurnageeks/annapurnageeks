@@ -151,9 +151,6 @@ Turn any git history into a 2-minute animated documentary with chapters, narrati
 **[RAT-for-MAC](https://github.com/annapurnageeks/RAT-for-MAC)** · **[PythonRAT-for-Windows](https://github.com/annapurnageeks/PythonRAT-for-Windows)**<br/>
 <sub>Educational remote access tools controlled through Telegram, used to study how attackers operate.</sub>
 
-**[Chrome-Password-Decrypt](https://github.com/annapurnageeks/Chrome-Password-Decrypt)**<br/>
-<sub>Research into how browsers store saved credentials.</sub>
-
 <sub><i>⚠️ For education and authorized testing only.</i></sub>
 
 </td>
